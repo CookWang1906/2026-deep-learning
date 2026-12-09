@@ -6,7 +6,7 @@ Repository này được dùng để lưu trữ các thông tin liên quan tới
 
 ## **Hướng dẫn tải các thư viện cần thiết**
 
-Mở cmd tại thư mục đang lưu trữ file 'requirements.txt' và nhập vào câu lệnh bên dưới để tự động tải các thư viện và phiên bản được sử dụng của chúng trong repo này.
+Git clone repo. Sau đó mở cmd tại thư mục đã clone có chứa 'requirements.txt' và nhập vào câu lệnh bên dưới để tự động tải các thư viện và phiên bản được sử dụng của chúng trong repo này. Sau khi hoàn thành tải, hãy chạy file Notebook "versions.ipynb" để kiểm tra.
 
 `pip install -r requirements.txt`
 
