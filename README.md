@@ -1,19 +1,117 @@
-# **Học sâu (Deep Learning)**
+# Deep Learning
 
-Repository này được dùng để lưu trữ các thông tin liên quan tới học sâu và đồng thời cũng là nơi nộp bài tập cá nhân của chủ sỡ hữu, các buổi thực hành là của từng tuần khác nhau và không bị trùng lặp với nhau, giảng viên phụ trách [Dr. Đỗ Như Tài](https://dntai.vneasy.net/).
+A collection of learning materials, practical exercises, and personal assignments related to **Deep Learning**.
 
-![image](https://images-ctf.baslerweb.com/dg51pdwahxgw/6DUrPe1CgaJhAION8iNUSP/ddb583f2a86808b6718e43fd78f43103/VC_Deep_Learning_Hero_3200x1800.webp?fm=webp&f=center&w=2400&q=60&fit=pad)
+This repository serves as a personal workspace for organizing course materials and documenting hands-on exercises throughout the course. Each practical session corresponds to a different week, with independent exercises and assignments.
 
-## **Hướng dẫn tải các thư viện cần thiết**
+## Course Information
 
-Git clone repo. Sau đó mở cmd tại thư mục đã clone có chứa 'requirements.txt' và nhập vào câu lệnh bên dưới để tự động tải các thư viện và phiên bản được sử dụng của chúng trong repo này. Sau khi hoàn thành tải, hãy chạy file Notebook "versions.ipynb" để kiểm tra.
+| Item | Details |
+|---|---|
+| Subject | Deep Learning |
+| Instructor | [Dr. Đỗ Như Tài](https://dntai.vneasy.net/) |
+| Repository Owner | [CookWang1906](https://github.com/CookWang1906) |
+| Purpose | Learning materials, weekly exercises, and personal assignments |
 
-`pip install -r requirements.txt`
+## Overview
 
-## **Tài liệu tham khảo**
+The repository covers various topics and practical implementations in Deep Learning. Its contents are organized to support learning, experimentation, and assignment submission throughout the course.
 
-- [Books about Deep Learning](https://github.com/CookWang1906/SGU26-Deep_learning/tree/main/Books/Deep%20Learning)
-- [Github Repo: PyTorch for Deep Learning - Zero to Mastery course](https://github.com/mrdbourke/pytorch-deep-learning)
-- [Github Repo: Deep Learning super courses](https://github.com/ChristosChristofidis/awesome-deep-learning#courses)
-- [Github Repo: Deep Learning Specialization by Andrew Ng](https://github.com/Kulbear/deep-learning-coursera)
-- [Github Repo: Machine Learning and Deep Learning in Python using Scikit-Learn, PyTorch](https://github.com/ageron/handson-mlp)
+The repository may include:
+
+- **Learning Materials:** Books, references, and supplementary resources.
+- **Weekly Exercises:** Hands-on notebooks and practical exercises from individual sessions.
+- **Personal Assignments:** Coursework and independent implementations.
+- **Environment Configuration:** Dependency requirements and tools used throughout the repository.
+
+## Repository Structure
+
+```text
+2026-deep-learning/
+│
+├── Books/
+│   └── Deep Learning/
+│
+├── [Weekly Exercises & Assignments]/
+│
+├── requirements.txt
+├── versions.ipynb
+└── README.md
+```
+
+*Note: The directory structure may evolve as new exercises, assignments, and learning materials are added.*
+
+## Getting Started
+
+Follow the instructions below to set up the development environment.
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/CookWang1906/SGU26-Deep_learning.git
+```
+
+Navigate to the cloned repository:
+
+```bash
+cd SGU26-Deep_learning
+```
+
+### 2. Install Dependencies
+
+It is recommended to use a virtual environment to avoid conflicts with other Python projects.
+
+Create and activate a virtual environment:
+
+**Windows:**
+```bash
+python -m venv .venv
+.venv\Scripts\activate
+```
+
+**Linux / macOS:**
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+```
+
+Install the required Python libraries:
+
+```bash
+pip install -r requirements.txt
+```
+
+### 3. Verify the Environment
+
+After installing the dependencies, open and run the [`versions.ipynb`](versions.ipynb) notebook to check the installed Python library versions and verify the development environment.
+
+## References & Learning Resources
+
+The following resources are useful for studying Deep Learning, exploring practical implementations, and expanding theoretical knowledge.
+
+### Books
+
+- [Deep Learning Books](https://github.com/CookWang1906/SGU26-Deep_learning/tree/main/Books/Deep%20Learning)
+
+### Courses & Tutorials
+
+- [PyTorch for Deep Learning – Zero to Mastery](https://github.com/mrdbourke/pytorch-deep-learning)
+- [Deep Learning Super Courses](https://github.com/ChristosChristofidis/awesome-deep-learning#courses)
+- [Deep Learning Specialization – Andrew Ng](https://github.com/Kulbear/deep-learning-coursera)
+
+### Practical Implementations
+
+- [Hands-On Machine Learning with Scikit-Learn and PyTorch](https://github.com/ageron/handson-mlp)
+
+## Notes
+
+- Weekly practical exercises are organized independently and are not intended to overlap.
+- `requirements.txt` contains the Python dependencies used in this repository.
+- The dependency list may be updated as the course progresses.
+- Some notebooks may require additional datasets or external resources to run properly.
+
+---
+
+**Maintained by [CookWang1906](https://github.com/CookWang1906)**
+
+*For learning and educational purposes.*
