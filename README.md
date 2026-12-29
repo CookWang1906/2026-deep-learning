@@ -48,13 +48,13 @@ Follow the instructions below to set up the development environment.
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/CookWang1906/SGU26-Deep_learning.git
+git clone https://github.com/CookWang1906/2026-deep-learning.git
 ```
 
 Navigate to the cloned repository:
 
 ```bash
-cd SGU26-Deep_learning
+cd 2026-deep-learning
 ```
 
 ### 2. Install Dependencies
@@ -91,7 +91,7 @@ The following resources are useful for studying Deep Learning, exploring practic
 
 ### Books
 
-- [Deep Learning Books](https://github.com/CookWang1906/SGU26-Deep_learning/tree/main/Books/Deep%20Learning)
+- [Deep Learning Books](https://github.com/CookWang1906/2026-deep-learning/tree/main/Books/Deep%20Learning)
 
 ### Courses & Tutorials
 
